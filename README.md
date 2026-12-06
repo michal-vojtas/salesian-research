@@ -2,7 +2,11 @@
 
 **[Download the complete Salesian & Don Bosco Research plugin (v0.2.3 ZIP)](https://raw.githubusercontent.com/michal-vojtas/salesian-research/main/downloads/Salesian-and-Don-Bosco-Research-v0.2.3.zip)**
 
-The ZIP includes the plugin manifest, research instructions, source catalogue, and all 24 XML resources. After downloading, extract it and use your AI application's plugin import or installation controls if they support this package format.
+Open the download link in your web browser. You can also open the [ZIP on GitHub](https://github.com/michal-vojtas/salesian-research/blob/main/downloads/Salesian-and-Don-Bosco-Research-v0.2.3.zip) and use **Download raw file**. The ZIP includes the plugin manifest, research instructions, source catalogue, and all 24 XML resources.
+
+### Import into ChatGPT
+
+If your account or workspace offers **Upload plugin**, select the downloaded ZIP in that interface. For a manually uploaded plugin you have permission to edit, open its details and choose **Upload new version** when that option is available. If you're working with Plugin Creator and it asks for the archive, attach the downloaded ZIP to that conversation. A regular chat attachment provides a file for the conversation. Plugin installation requires the relevant plugin controls and permissions, which depend on your account and workspace. See [Plugins in ChatGPT](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt).
 
 ## About
 
@@ -12,14 +16,24 @@ Its first project, **Salesian & Don Bosco Research**, is a research assistant cr
 
 The plugin uses a structured source catalogue, XML research texts, and citation instructions. It prioritizes primary sources for Don Bosco's own writings, distinguishes them from later interpretations, and links specific passages to the corresponding editions when page references are available. Browse the [source catalogue](SOURCE-CATALOGUE.md) for links to the original PDFs.
 
-## Download for AI agents and scripts
+## Download from a terminal or an AI agent
 
-The public HTTPS link above serves the ZIP directly. Agents and scripts with network access can retrieve it without a GitHub account. They can verify the downloaded file with the SHA-256 checksum below.
+Run this command in a local terminal or an agent environment with access to `raw.githubusercontent.com`.
 
 ```sh
 curl --fail --location --output Salesian-and-Don-Bosco-Research-v0.2.3.zip \
   https://raw.githubusercontent.com/michal-vojtas/salesian-research/main/downloads/Salesian-and-Don-Bosco-Research-v0.2.3.zip
 ```
+
+If the environment can reach `api.github.com`, the GitHub Contents API offers another download route.
+
+```sh
+curl --fail --location --header 'Accept: application/vnd.github.raw+json' \
+  --output Salesian-and-Don-Bosco-Research-v0.2.3.zip \
+  'https://api.github.com/repos/michal-vojtas/salesian-research/contents/downloads/Salesian-and-Don-Bosco-Research-v0.2.3.zip?ref=main'
+```
+
+If both hosts are unavailable inside a chat, download the ZIP in your own browser and attach it to the conversation if needed.
 
 SHA-256 `7a5f85bd351dca90255a627beaec5f204efbe3809a89065dec8ff9c43fb74e23`
 
