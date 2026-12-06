@@ -1,0 +1,31 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "salesian-don-bosco-research",
+  "version": "0.2.3",
+  "description": "Answer questions about Salesian education, history, and ministry using relevant scholarly sources from the academic repository salesian.online.",
+  "author": {
+    "name": "Michal Vojtáš"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Salesian & Don Bosco Research",
+        "shortDescription": "Salesian Knowledge Database",
+        "longDescription": "Salesian & Don Bosco Research answers questions about Salesian education, history, and ministry, including Don Bosco, Salesian pedagogy, spirituality, and youth ministry. It bases its answers on relevant scholarly and scientific sources available through the academic repository salesian.online, alongside the designated authoritative sources. It identifies and links the sources used, distinguishes historical primary sources from scholarly interpretations, and compares relevant perspectives to support informed study and research. Plugin author: Michal Vojtáš. Institution of reference: Centro Studi Don Bosco.",
+        "developerName": "Michal Vojtáš",
+        "category": "Productivity",
+        "capabilities": [
+          "Interactive"
+        ],
+        "defaultPrompt": [
+          "Research a question about Don Bosco or Salesian education and cite the most relevant sources.",
+          "Explain a Salesian concept historically and pedagogically, distinguishing primary and secondary sources.",
+          "Compare interpretations of a Salesian theme and include relevant sources from salesian.online."
+        ],
+        "logo": "./assets/salesian-research.png",
+        "composerIcon": "./assets/salesian-research.png",
+        "privacyPolicyURL": "https://www.unisal.it/page/1807-documenti-di-informativa-sulla-privacy"
+      }
+    }
+  }
+}

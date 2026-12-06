@@ -25,7 +25,7 @@ SHA-256 `7a5f85bd351dca90255a627beaec5f204efbe3809a89065dec8ff9c43fb74e23`
 
 ## Contribute
 
-Fork this repository and open a pull request to propose improvements. Use [GitHub Issues](https://github.com/michal-vojtas/salesian-research/issues) for bug reports, citation corrections, and source suggestions. Include the edition, passage locator, or source link when reporting a bibliographic correction.
+Browse the [editable plugin files](plugins/salesian-don-bosco-research), including the manifests, research instructions, and XML sources. Fork this repository and open a pull request to propose improvements. Use [GitHub Issues](https://github.com/michal-vojtas/salesian-research/issues) for bug reports, citation corrections, and source suggestions. Include the edition, passage locator, or source link when reporting a bibliographic correction.
 
 ## License
 
