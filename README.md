@@ -23,7 +23,7 @@ Its first project, **Salesian & Don Bosco Research**, is a research assistant cr
 
 The plugin uses a structured source catalogue, XML research texts, and citation instructions. It prioritizes primary sources for Don Bosco's own writings, distinguishes them from later interpretations, and links specific passages to the corresponding editions when page references are available. Browse the [source catalogue](SOURCE-CATALOGUE.md) for links to the original PDFs.
 
-## Use directly by an AI agent
+## Ready-to-use prompt for AI agents
 
 ```text
 My question: [Write your question here.]
