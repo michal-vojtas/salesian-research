@@ -1,5 +1,7 @@
 # Salesian Research
 
+**Salesian & Don Bosco Research** helps you answer questions about Don Bosco and Salesian education, history, and spirituality, with citations and links to the sources.
+
 **[Download the complete Salesian & Don Bosco Research plugin (v0.2.3 ZIP)](https://raw.githubusercontent.com/michal-vojtas/salesian-research/main/downloads/Salesian-and-Don-Bosco-Research-v0.2.3.zip)**
 
 Open the download link in your web browser. You can also open the [ZIP on GitHub](https://github.com/michal-vojtas/salesian-research/blob/main/downloads/Salesian-and-Don-Bosco-Research-v0.2.3.zip) and use **Download raw file**. The ZIP includes the plugin manifest, research instructions, source catalogue, and all 24 XML resources.
@@ -11,7 +13,7 @@ Open the download link in your web browser. You can also open the [ZIP on GitHub
 3. Choose **Add (+)**, then **Upload plugin**. Select the downloaded ZIP and follow the prompts.
 4. Once the plugin is available, add it to a new conversation with the **+** button.
 
-On **Claude Free**, you can upload Salesian Research as a skill. Extract the plugin ZIP, create a ZIP of the `skills/salesian-research` folder, and upload that ZIP via **Customize → Skills → + → Create skill → Upload a skill**. [Claude Help](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
+Plugin and skill upload options vary by platform, plan, and account type. In managed workspaces, availability also depends on your role and administrator settings. If you don’t see an upload option, check [ChatGPT Help](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt) or [Claude Help](https://support.claude.com/en/articles/13837440-use-plugins-in-claude).
 
 ## About
 
