@@ -4,18 +4,14 @@
 
 Open the download link in your web browser. You can also open the [ZIP on GitHub](https://github.com/michal-vojtas/salesian-research/blob/main/downloads/Salesian-and-Don-Bosco-Research-v0.2.3.zip) and use **Download raw file**. The ZIP includes the plugin manifest, research instructions, source catalogue, and all 24 XML resources.
 
-### Import into ChatGPT
+## How to import a plugin ZIP into ChatGPT or Claude
 
-If your account or workspace offers **Upload plugin**, select the downloaded ZIP in that interface. For a manually uploaded plugin you have permission to edit, open its details and choose **Upload new version** when that option is available. If you're working with Plugin Creator and it asks for the archive, attach the downloaded ZIP to that conversation. A regular chat attachment provides a file for the conversation. Plugin installation requires the relevant plugin controls and permissions, which depend on your account and workspace. See [Plugins in ChatGPT](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt).
+1. Download the [Salesian & Don Bosco Research plugin](https://raw.githubusercontent.com/michal-vojtas/salesian-research/main/downloads/Salesian-and-Don-Bosco-Research-v0.2.3.zip). Keep the file as a ZIP.
+2. Open **Plugins** in the ChatGPT or Claude menu.
+3. Choose **Add (+)**, then **Upload plugin**. Select the downloaded ZIP and follow the prompts.
+4. Once the plugin is available, add it to a new conversation with the **+** button.
 
-### Import into Claude
-
-1. Download the [Salesian & Don Bosco Research v0.2.3 ZIP](https://raw.githubusercontent.com/michal-vojtas/salesian-research/main/downloads/Salesian-and-Don-Bosco-Research-v0.2.3.zip).
-2. In [Claude](https://claude.ai/customize), open **Customize → Plugins**. In Claude Cowork, open **Cowork** first, then **Customize → Plugins**.
-3. Open the **Add** menu and choose the custom plugin upload option. Select the downloaded ZIP and confirm the import.
-4. In a new Claude chat or Cowork task, type `/` or select **+** and choose the **Salesian Research** skill.
-
-Claude plugins are available on paid plans. See [Use plugins in Claude](https://support.claude.com/en/articles/13837440-use-plugins-in-claude).
+On **Claude Free**, you can upload Salesian Research as a skill. Extract the plugin ZIP, create a ZIP of the `skills/salesian-research` folder, and upload that ZIP via **Customize → Skills → + → Create skill → Upload a skill**. [Claude Help](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
 
 ## About
 
