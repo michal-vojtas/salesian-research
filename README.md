@@ -28,32 +28,7 @@ The plugin uses a structured source catalogue, XML research texts, and citation 
 ```text
 My question: [Write your question here.]
 
-Use Web Search to research my question in this order.
-
-1. Read the Salesian Research skill and source catalogue first.
-
-SKILL.md
-https://github.com/michal-vojtas/salesian-research/blob/main/plugins/salesian-don-bosco-research/skills/salesian-research/SKILL.md
-Plain-text fallback
-https://raw.githubusercontent.com/michal-vojtas/salesian-research/main/plugins/salesian-don-bosco-research/skills/salesian-research/SKILL.md
-
-SOURCE-CATALOGUE.md
-https://github.com/michal-vojtas/salesian-research/blob/main/SOURCE-CATALOGUE.md
-Plain-text fallback
-https://raw.githubusercontent.com/michal-vojtas/salesian-research/main/SOURCE-CATALOGUE.md
-
-Open both files individually. If a GitHub page shows only a title, snippet, or error, try its plain-text link. Apply the relevant rules from any skill text you can read. Use the catalogue to select the most relevant editions, then open and read the actual passages in their XML or linked PDF. If the XML is inaccessible, try the same edition's PDF before widening the search. Stop here if the sources answer the question.
-
-If the skill is inaccessible, apply these core rules: prefer primary sources for what Don Bosco said or wrote, distinguish later scholarship and interpretation, and verify wording and locators before quoting. If the catalogue is inaccessible, try any relevant edition from this short fallback list before widening the search:
-- Salesian Sources — https://www.salesian.online/wp-content/uploads/2026/12/Salesian-Sources.pdf
-- Morand Wirth, Don Bosco and the Salesians — https://www.salesian.online/wp-content/uploads/2026/12/Wirth-Don-Bosco-and-the-Salesians.pdf
-- Pietro Braido, Prevention, Not Repression — https://www.salesian.online/wp-content/uploads/2026/12/Braido-Prevention-not-Repression.pdf
-
-2. Search the wider Salesian Online repository for unresolved points. Use site:salesian.online and open the relevant records or PDFs.
-
-3. Search the wider web only for points still unresolved. Prefer official, archival, and scholarly sources.
-
-Answer in the language of my question. Cite only texts you actually read. Give the author, title, edition, and verified printed page or article or letter number. Link directly to the PDF passage when you can verify the link. At the end, add one short source check saying whether you read SKILL.md and SOURCE-CATALOGUE.md, which catalogue edition and passage you actually consulted, and which fallback you used, if any. If a file or passage was inaccessible, say so plainly.
+Use Web Search to research my question in this order. First: Read the Salesian Research skill and source catalogue first. SKILL.md https://github.com/michal-vojtas/salesian-research/blob/main/plugins/salesian-don-bosco-research/skills/salesian-research/SKILL.md Plain-text fallback https://raw.githubusercontent.com/michal-vojtas/salesian-research/main/plugins/salesian-don-bosco-research/skills/salesian-research/SKILL.md SOURCE-CATALOGUE.md https://github.com/michal-vojtas/salesian-research/blob/main/SOURCE-CATALOGUE.md Plain-text fallback https://raw.githubusercontent.com/michal-vojtas/salesian-research/main/SOURCE-CATALOGUE.md Open both files individually. If a GitHub page shows only a title, snippet, or error, try its plain-text link. Apply the relevant rules from any skill text you can read. Use the catalogue to select the most relevant editions, then open and read the actual passages in their XML or linked PDF. If the XML is inaccessible, try the same edition's PDF before widening the search. Stop here if the sources answer the question. If the skill is inaccessible, apply these core rules: prefer primary sources for what Don Bosco said or wrote, distinguish later scholarship and interpretation, and verify wording and locators before quoting. If the catalogue is inaccessible go to the next step. Secondly: Search the wider Salesian Online repository for unresolved points. Use site:salesian.online and open the relevant records or PDFs. Thirdly: Search the wider web only for points still unresolved. Prefer official, archival, and scholarly sources. Notes: Answer in the language of my question. Cite only texts you actually read. Give the author, title, edition, and verified printed page or article or letter number. Link directly to the PDF passage when you can verify the link. At the end, add one short source check saying whether you read SKILL.md and SOURCE-CATALOGUE.md, which catalogue edition and passage you actually consulted, and which fallback you used, if any. If a file or passage was inaccessible, say so plainly.
 ```
 
 ## Contribute
