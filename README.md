@@ -19,6 +19,8 @@ The plugin uses a structured source catalogue, XML research texts, and citation 
 ## Use directly by an AI agent
 
 ```text
+My question: [Write your question here.]
+
 Use Web Search to research my question in this order.
 
 1. Read the Salesian Research skill and source catalogue first.
@@ -45,8 +47,6 @@ If the skill is inaccessible, apply these core rules: prefer primary sources for
 3. Search the wider web only for points still unresolved. Prefer official, archival, and scholarly sources.
 
 Answer in the language of my question. Cite only texts you actually read. Give the author, title, edition, and verified printed page or article or letter number. Link directly to the PDF passage when you can verify the link. At the end, add one short source check saying whether you read SKILL.md and SOURCE-CATALOGUE.md, which catalogue edition and passage you actually consulted, and which fallback you used, if any. If a file or passage was inaccessible, say so plainly.
-
-My question: [Write your question here.]
 ```
 
 ## Contribute
